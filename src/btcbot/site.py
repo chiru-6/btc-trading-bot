@@ -37,7 +37,7 @@ def _day(ts) -> str:
 
 def build_payload(data_csv: Path, state_path: Path, trades_csv: Path,
                   model_path: Path | None, curve_csv: Path | None,
-                  repo: str | None, price_days: int = 180) -> dict:
+                  repo: str | None, price_days: int = 365) -> dict:
     df = D.load_csv(data_csv)
     closes = df["close"]
     payload: dict = {
