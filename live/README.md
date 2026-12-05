@@ -1,15 +1,15 @@
 # Live paper-trading status
 
-_Updated automatically by GitHub Actions. Last candle: 2026-12-03 00:00:00+00:00_
+_Updated automatically by GitHub Actions. Last candle: 2026-12-04 00:00:00+00:00_
 
 | | Bot | Buy & hold |
 |---|---:|---:|
-| Account value | $876.11 | $862.11 |
-| Return | -12.39% | -13.79% |
+| Account value | $874.80 | $742.65 |
+| Return | -12.52% | -25.74% |
 
-- Running since **2026-11-23** (10 daily candles)
-- Current position: **CASH** (latest P(up) = 0.430)
-- Trades so far: **4**
+- Running since **2026-11-23** (11 daily candles)
+- Current position: **LONG BTC** (latest P(up) = 0.557)
+- Trades so far: **5**
 
 ![live equity](equity.png)
 
